@@ -1,1 +1,11 @@
-{ "versionCode": 10004, "versionName": "1.0.4", "changes": ["..."], "minSupported": 0 }
+{
+  "versionCode": 10003,
+  "versionName": "1.0.3",
+  "changes": [],
+  "lunarMonths": {
+    "baseHijriYear": 1448,
+    "baseHijriMonth": 1,
+    "revision": 1,
+    "starts": ["2026-06-17", "2026-07-16"]
+  }
+}
